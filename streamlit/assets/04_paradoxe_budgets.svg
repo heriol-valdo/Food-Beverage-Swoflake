@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 380" font-family="Helvetica, Arial, sans-serif">
+  <rect width="900" height="380" fill="#fafafa" rx="12"/>
+  <text x="450" y="35" text-anchor="middle" font-size="20" font-weight="700" fill="#1a1a1a">Le paradoxe : les petits budgets gagnent</text>
+  <text x="450" y="58" text-anchor="middle" font-size="13" fill="#666">Top 10 campagnes par ROI — la corrélation budget / performance est inversée</text>
+
+  <!-- Bloc gauche : moyenne actuelle -->
+  <rect x="60" y="100" width="240" height="220" fill="#fff" stroke="#ef4444" stroke-width="2" rx="10"/>
+  <text x="180" y="135" text-anchor="middle" font-size="13" font-weight="700" fill="#cc0000">MODÈLE ACTUEL</text>
+  <text x="180" y="155" text-anchor="middle" font-size="11" fill="#666">"Few big campaigns"</text>
+  <text x="180" y="200" text-anchor="middle" font-size="32" font-weight="700" fill="#1a1a1a">~250 k €</text>
+  <text x="180" y="220" text-anchor="middle" font-size="11" fill="#666">Budget moyen par campagne</text>
+  <text x="180" y="265" text-anchor="middle" font-size="32" font-weight="700" fill="#cc0000">x 0,01</text>
+  <text x="180" y="285" text-anchor="middle" font-size="11" fill="#cc0000">ROI moyen catastrophique</text>
+  <text x="180" y="305" text-anchor="middle" font-size="10" fill="#666">4 861 campagnes • 1,23 Md€</text>
+
+  <!-- Flèche -->
+  <line x1="320" y1="210" x2="380" y2="210" stroke="#1e3a5f" stroke-width="3" marker-end="url(#arr2)"/>
+  <defs>
+    <marker id="arr2" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#1e3a5f"/>
+    </marker>
+  </defs>
+  <text x="350" y="200" text-anchor="middle" font-size="10" font-weight="700" fill="#1e3a5f">PIVOT</text>
+
+  <!-- Bloc droit : modèle gagnant -->
+  <rect x="400" y="100" width="240" height="220" fill="#fff" stroke="#10b981" stroke-width="2" rx="10"/>
+  <text x="520" y="135" text-anchor="middle" font-size="13" font-weight="700" fill="#0a8a82">MODÈLE GAGNANT</text>
+  <text x="520" y="155" text-anchor="middle" font-size="11" fill="#666">"Many small &amp; targeted"</text>
+  <text x="520" y="200" text-anchor="middle" font-size="32" font-weight="700" fill="#1a1a1a">~6 k €</text>
+  <text x="520" y="220" text-anchor="middle" font-size="11" fill="#666">Budget des campagnes top ROI</text>
+  <text x="520" y="265" text-anchor="middle" font-size="32" font-weight="700" fill="#0a8a82">x 1,73</text>
+  <text x="520" y="285" text-anchor="middle" font-size="11" fill="#0a8a82">Mcbride PLC — meilleure perf</text>
+  <text x="520" y="305" text-anchor="middle" font-size="10" fill="#666">Radio • Europe • Electronics • 2014</text>
+
+  <!-- Bloc impact -->
+  <rect x="680" y="100" width="180" height="220" fill="#1e3a5f" rx="10"/>
+  <text x="770" y="135" text-anchor="middle" font-size="12" font-weight="700" fill="#FFD700">IMPACT POTENTIEL</text>
+  <text x="770" y="180" text-anchor="middle" font-size="11" fill="#fff">Si on réplique le modèle</text>
+  <text x="770" y="195" text-anchor="middle" font-size="11" fill="#fff">"Mcbride PLC"</text>
+
+  <text x="770" y="232" text-anchor="middle" font-size="22" font-weight="700" fill="#FFD700">1 €</text>
+  <text x="770" y="250" text-anchor="middle" font-size="11" fill="#a8c5e0">investi</text>
+  <text x="770" y="265" text-anchor="middle" font-size="14" fill="#fff">↓</text>
+  <text x="770" y="290" text-anchor="middle" font-size="22" font-weight="700" fill="#FFD700">1,73 €</text>
+  <text x="770" y="308" text-anchor="middle" font-size="11" fill="#a8c5e0">de CA</text>
+
+  <text x="450" y="358" text-anchor="middle" font-size="12" font-style="italic" fill="#444">⚡ Fragmenter les gros budgets en dizaines de campagnes ciblées, géolocalisées, à reproduire à grande échelle.</text>
+</svg>

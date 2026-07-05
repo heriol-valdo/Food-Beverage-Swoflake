@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" font-family="Helvetica, Arial, sans-serif">
+  <rect width="900" height="360" fill="#fafafa" rx="12"/>
+  <text x="450" y="35" text-anchor="middle" font-size="20" font-weight="700" fill="#1a1a1a">Saisonnalité réelle : pic Q1, creux d'octobre</text>
+  <text x="450" y="58" text-anchor="middle" font-size="13" fill="#666">CA cumulé par mois — toutes années confondues</text>
+
+  <!-- Axe Y -->
+  <line x1="80" y1="280" x2="80" y2="100" stroke="#333" stroke-width="2"/>
+  <text x="60" y="105" text-anchor="end" font-size="10" fill="#666">500k</text>
+  <text x="60" y="170" text-anchor="end" font-size="10" fill="#666">400k</text>
+  <text x="60" y="225" text-anchor="end" font-size="10" fill="#666">300k</text>
+  <text x="60" y="280" text-anchor="end" font-size="10" fill="#666">200k</text>
+
+  <!-- Axe X -->
+  <line x1="80" y1="280" x2="850" y2="280" stroke="#333" stroke-width="2"/>
+
+  <!-- Données mensuelles (estimées d'après screenshot saisonnalité) -->
+  <!-- Jan 470 -->
+  <rect x="100" y="116" width="50" height="164" fill="#10b981" rx="3"/>
+  <text x="125" y="108" text-anchor="middle" font-size="11" font-weight="700" fill="#10b981">470k</text>
+  <text x="125" y="298" text-anchor="middle" font-size="10" fill="#1a1a1a">Jan</text>
+  <!-- Fév 400 -->
+  <rect x="160" y="155" width="50" height="125" fill="#84cc16" rx="3"/>
+  <text x="185" y="147" text-anchor="middle" font-size="10" fill="#666">400k</text>
+  <text x="185" y="298" text-anchor="middle" font-size="10" fill="#1a1a1a">Fév</text>
+  <!-- Mar 410 -->
+  <rect x="220" y="148" width="50" height="132" fill="#84cc16" rx="3"/>
+  <text x="245" y="140" text-anchor="middle" font-size="10" fill="#666">410k</text>
+  <text x="245" y="298" text-anchor="middle" font-size="10" fill="#1a1a1a">Mar</text>
+  <!-- Avr 405 -->
+  <rect x="280" y="151" width="50" height="129" fill="#84cc16" rx="3"/>
+  <text x="305" y="143" text-anchor="middle" font-size="10" fill="#666">405k</text>
+  <text x="305" y="298" text-anchor="middle" font-size="10" fill="#1a1a1a">Avr</text>
+  <!-- Mai 470 -->
+  <rect x="340" y="116" width="50" height="164" fill="#10b981" rx="3"/>
+  <text x="365" y="108" text-anchor="middle" font-size="11" font-weight="700" fill="#10b981">470k</text>
+  <text x="365" y="298" text-anchor="middle" font-size="10" fill="#1a1a1a">Mai</text>
+  <!-- Jun 405 -->
+  <rect x="400" y="151" width="50" height="129" fill="#84cc16" rx="3"/>
+  <text x="425" y="143" text-anchor="middle" font-size="10" fill="#666">405k</text>
+  <text x="425" y="298" text-anchor="middle" font-size="10" fill="#1a1a1a">Jun</text>
+  <!-- Jul 410 -->
+  <rect x="460" y="148" width="50" height="132" fill="#fbbf24" rx="3"/>
+  <text x="485" y="140" text-anchor="middle" font-size="10" fill="#666">410k</text>
+  <text x="485" y="298" text-anchor="middle" font-size="10" fill="#1a1a1a">Jul</text>
+  <!-- Aoû 430 -->
+  <rect x="520" y="138" width="50" height="142" fill="#84cc16" rx="3"/>
+  <text x="545" y="130" text-anchor="middle" font-size="10" fill="#666">430k</text>
+  <text x="545" y="298" text-anchor="middle" font-size="10" fill="#1a1a1a">Aoû</text>
+  <!-- Sep 350 -->
+  <rect x="580" y="186" width="50" height="94" fill="#f97316" rx="3"/>
+  <text x="605" y="178" text-anchor="middle" font-size="10" fill="#666">350k</text>
+  <text x="605" y="298" text-anchor="middle" font-size="10" fill="#1a1a1a">Sep</text>
+  <!-- Oct 320 (creux) -->
+  <rect x="640" y="205" width="50" height="75" fill="#ef4444" rx="3"/>
+  <text x="665" y="197" text-anchor="middle" font-size="11" font-weight="700" fill="#ef4444">320k</text>
+  <text x="665" y="298" text-anchor="middle" font-size="10" fill="#1a1a1a">Oct</text>
+  <!-- Nov 420 -->
+  <rect x="700" y="142" width="50" height="138" fill="#84cc16" rx="3"/>
+  <text x="725" y="134" text-anchor="middle" font-size="10" fill="#666">420k</text>
+  <text x="725" y="298" text-anchor="middle" font-size="10" fill="#1a1a1a">Nov</text>
+  <!-- Déc 425 -->
+  <rect x="760" y="139" width="50" height="141" fill="#84cc16" rx="3"/>
+  <text x="785" y="131" text-anchor="middle" font-size="10" fill="#666">425k</text>
+  <text x="785" y="298" text-anchor="middle" font-size="10" fill="#1a1a1a">Déc</text>
+
+  <!-- Annotations -->
+  <rect x="100" y="80" width="290" height="22" fill="#10b981" fill-opacity="0.15" stroke="#10b981" rx="4"/>
+  <text x="245" y="96" text-anchor="middle" font-size="11" font-weight="700" fill="#0a8a82">✓ FENÊTRE DE PIC : Janvier &amp; Mai</text>
+
+  <rect x="580" y="225" width="170" height="20" fill="#ef4444" fill-opacity="0.15" stroke="#ef4444" rx="4"/>
+  <text x="665" y="240" text-anchor="middle" font-size="10" font-weight="700" fill="#cc0000">✗ Creux Sep-Oct</text>
+
+  <text x="450" y="345" text-anchor="middle" font-size="12" font-style="italic" fill="#444">⚡ La pression marketing doit être maximale en novembre-avril, pas concentrée en T4 comme l'intuition le suggérerait.</text>
+</svg>

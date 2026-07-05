@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 480" font-family="Helvetica, Arial, sans-serif">
+  <rect width="900" height="480" fill="#fafafa" rx="12"/>
+  <text x="450" y="35" text-anchor="middle" font-size="20" font-weight="700" fill="#1a1a1a">Plan d'action : 4 leviers pour reconquérir 10 points</text>
+  <text x="450" y="58" text-anchor="middle" font-size="13" fill="#666">Tirés directement des constats data — chaque levier répond à un problème mesuré</text>
+
+  <!-- Pilier 1 : Géofencing promo -->
+  <rect x="50" y="90" width="395" height="170" fill="#fff" stroke="#10b981" stroke-width="3" rx="10"/>
+  <circle cx="80" cy="120" r="20" fill="#10b981"/>
+  <text x="80" y="127" text-anchor="middle" font-size="18" font-weight="700" fill="#fff">1</text>
+  <text x="115" y="120" font-size="14" font-weight="700" fill="#0a8a82">GÉOFENCER LES PROMOTIONS</text>
+  <text x="115" y="138" font-size="10" fill="#666">Constat : −0,2 % en moyenne, mais +46 % en Oceania</text>
+  <text x="70" y="170" font-size="11" fill="#1a1a1a">▸ Concentrer les promos sur Oceania &amp; North America</text>
+  <text x="70" y="195" font-size="11" fill="#1a1a1a">▸ Arrêter immédiatement les promos en Afrique (−47 %)</text>
+  <text x="70" y="220" font-size="11" fill="#1a1a1a">▸ Tester en Europe / South America avant de déployer</text>
+  <text x="70" y="248" font-size="11" font-weight="700" fill="#0a8a82">→ Uplift attendu : +25 à +40 % sur les régions ciblées</text>
+
+  <!-- Pilier 2 : Many small wins -->
+  <rect x="455" y="90" width="395" height="170" fill="#fff" stroke="#FFD700" stroke-width="3" rx="10"/>
+  <circle cx="485" cy="120" r="20" fill="#FFD700"/>
+  <text x="485" y="127" text-anchor="middle" font-size="18" font-weight="700" fill="#fff">2</text>
+  <text x="520" y="120" font-size="14" font-weight="700" fill="#B8860B">FRAGMENTER LES BUDGETS</text>
+  <text x="520" y="138" font-size="10" fill="#666">Constat : meilleurs ROI sur budgets 5-8 k€</text>
+  <text x="475" y="170" font-size="11" fill="#1a1a1a">▸ Diviser les méga-campagnes en lots de 5-10 k€</text>
+  <text x="475" y="195" font-size="11" fill="#1a1a1a">▸ Reproduire le modèle "Mcbride PLC" (Radio Europe)</text>
+  <text x="475" y="220" font-size="11" fill="#1a1a1a">▸ A/B tester avant de scaler</text>
+  <text x="475" y="248" font-size="11" font-weight="700" fill="#B8860B">→ Cible : ROI moyen x0,01 → x1,2 minimum</text>
+
+  <!-- Pilier 3 : Calendrier inversé -->
+  <rect x="50" y="280" width="395" height="170" fill="#fff" stroke="#9370DB" stroke-width="3" rx="10"/>
+  <circle cx="80" cy="310" r="20" fill="#9370DB"/>
+  <text x="80" y="317" text-anchor="middle" font-size="18" font-weight="700" fill="#fff">3</text>
+  <text x="115" y="310" font-size="14" font-weight="700" fill="#5e3aa6">CALENDRIER INVERSÉ</text>
+  <text x="115" y="328" font-size="10" fill="#666">Constat : pic en Jan-Mai, creux en Sep-Oct</text>
+  <text x="70" y="360" font-size="11" fill="#1a1a1a">▸ Investissement marketing massif en Nov-Dec-Jan</text>
+  <text x="70" y="385" font-size="11" fill="#1a1a1a">▸ Préparer le pic Q1 (470 k€/mois en Jan et Mai)</text>
+  <text x="70" y="410" font-size="11" fill="#1a1a1a">▸ Réduire la dépense en Sep-Oct (faible rendement)</text>
+  <text x="70" y="438" font-size="11" font-weight="700" fill="#5e3aa6">→ Cible : +15 % de CA sur fenêtre Q1 2026</text>
+
+  <!-- Pilier 4 : Sortir du dumping promo -->
+  <rect x="455" y="280" width="395" height="170" fill="#fff" stroke="#FFA500" stroke-width="3" rx="10"/>
+  <circle cx="485" cy="310" r="20" fill="#FFA500"/>
+  <text x="485" y="317" text-anchor="middle" font-size="18" font-weight="700" fill="#fff">4</text>
+  <text x="520" y="310" font-size="14" font-weight="700" fill="#cc7700">REPENSER LE PORTEFEUILLE PROMO</text>
+  <text x="520" y="328" font-size="10" fill="#666">Constat : 88 promos sur Organic uniquement</text>
+  <text x="475" y="360" font-size="11" fill="#1a1a1a">▸ Diversifier au-delà du segment Organic</text>
+  <text x="475" y="385" font-size="11" fill="#1a1a1a">▸ Tester d'autres mécaniques (bundle, cross-sell)</text>
+  <text x="475" y="410" font-size="11" fill="#1a1a1a">▸ Mesurer l'uplift par catégorie avant déploiement</text>
+  <text x="475" y="438" font-size="11" font-weight="700" fill="#cc7700">→ Couverture catégorielle x 3 d'ici 6 mois</text>
+</svg>
